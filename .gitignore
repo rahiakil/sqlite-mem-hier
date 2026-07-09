@@ -1,0 +1,7 @@
+build/
+*.o
+*.a
+*.so
+*.db
+vendor/sqlite3.c
+vendor/sqlite3.h
